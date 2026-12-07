@@ -21,6 +21,10 @@ I am a Ph.D. student in the Computer Science Department at UC San Diego, where I
 * * *
 ## Peer-Reviewed Publications
 
+
+Enze Liu, Elisa Luo, Jian Chen Yan, **Katherine Izhikevich**, Stewart Grant, Deian Stefan, Stefan Savage, Geoffrey M. Voelker.
+Count of Monte Crypto: Accounting-based Defenses for Cross-Chain Token Bridges. In Proceedings of the 22nd _ACM ASIA Conference on Computer and Communications Security_, Macau 2027.
+
 **Katherine Izhikevich**, Ben Du, Manda Tran, Sumanth Rao, Alisha Ukani, Ray Bellis, Liz Izhikevich. [Rooting Out Incorrect RIPE Atlas Probe Geolocations](/assets/papers/ripe_paper.pdf). In Proceedings of the 26th _ACM Internet Measurement Conference_, Karlsruhe, Germany 2026.
 
 > 🌐 [Website](https://kizhikevich.github.io/violating_ripe_probes/) · 💻 [GitHub](https://github.com/kizhikevich/violating_ripe_probes)
